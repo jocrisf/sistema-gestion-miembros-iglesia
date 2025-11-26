@@ -1,0 +1,43 @@
+# .gitignore para Sistema Gestión Iglesia
+
+# Configuración local de base de datos (CADA PROGRAMADOR TIENE LA SUYA)
+/config/database.php
+
+# Archivos de sesión y temporales
+*.session
+*.tmp
+*.temp
+
+# Logs del sistema
+*.log
+logs/
+
+# Archivos subidos por usuarios
+/assets/uploads/
+/uploads/
+imagenes/
+
+# Backup de bases de datos
+*.sql
+*.backup
+backup/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos de IDE/Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-*
+
+# Variables de entorno
+.env
+config.env
+
+# Cache y archivos temporales de PHP
+*.cache
+/cache/
